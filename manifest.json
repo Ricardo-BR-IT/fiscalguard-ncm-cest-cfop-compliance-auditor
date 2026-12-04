@@ -1,0 +1,29 @@
+{
+  "slug": "fiscalguard-ncm-cest-cfop-compliance-auditor",
+  "name": "FiscalGuard: NCM-CEST-CFOP Compliance Auditor",
+  "platform": "bling",
+  "niche": "Bling Central de Extensões • Fiscal Automation & Tax Compliance",
+  "pitch_summary": "Automatiza a auditoria preventiva de notas fiscais cruzando o NCM do produto com a matriz de tributação estadual para evitar rejeições na SEFAZ e glosas fiscais por erro de CEST ou CFOP.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "validate_tax_matrix_consistency",
+    "sync_ncm_cest_compliance_report",
+    "auto_correct_fiscal_nature_by_uf"
+  ],
+  "sample_payload": {
+    "product_id": "123456789",
+    "ncm_code": "8517.12.31",
+    "cest_code": "21.054.00",
+    "origin_uf": "SP",
+    "destination_uf": "RJ",
+    "is_simples_nacional": true,
+    "apply_auto_correction": true
+  },
+  "scopes": [
+    "produtos.read",
+    "produtos.write",
+    "notas_fiscais.read",
+    "notas_fiscais.write"
+  ],
+  "payment_url": "https://buy.stripe.com/5kQ4gBdAt4pYc0s7k79MY1I"
+}
